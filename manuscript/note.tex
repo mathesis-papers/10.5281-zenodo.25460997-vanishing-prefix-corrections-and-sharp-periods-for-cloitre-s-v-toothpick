@@ -1,0 +1,232 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Vanishing prefix corrections and sharp periods for Cloitre's V-toothpick kernel},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={V-toothpick kernel periodicity; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Vanishing prefix corrections and sharp periods for Cloitre's V-toothpick kernel}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+We answer Cloitre's open question (arXiv:2611.23172v1, p.~30, \S9,
+third paragraph) by showing that a change of the triangular boundary
+leaves the relevant births unchanged, so every prefix correction vanishes.
+For a power of two $P\ge2$, the kernel modulo $z^P$ has least period $2P$
+from index zero. A single boundary birth distinguishes the two halves
+of the period.
+\end{abstract}
+
+\section{The kernel}
+Cloitre \cite[Theorem~39]{cloitre} proved that each positive-degree
+coefficient of the V-toothpick kernel is eventually periodic. We show
+that periodicity starts at index zero. This removes the polynomial term
+in the formula for the binomial windows. We also determine the least
+period of every truncation, using a coefficient whose degree is a power
+of two.
+
+Write $v=(p,x,y)$ with $p\in\{0,1\}$ and $x,y\in\mathbb Z$. In the
+honeycomb graph, $(0,x,y)$ is adjacent to $(1,x,y)$, $(1,x-1,y)$ and
+$(1,x,y-1)$; edges are undirected. Denote the two types by $A(x,y)$ and $B(x,y)$ for $p=0$ and $1$, respectively. Put $g(v)=2x+y+p$ and define
+\[
+D(a,K)=\{v:x,y\ge0,\ x+y<a,\ g(v)<K\},\qquad
+\Omega_{a,d}=D(a,2a-d).
+\]
+The seed $(0,0,0)$ is born at time zero. At each step the vertices born
+at the preceding step send proposals to untouched neighbors in the domain.
+A first touch by one proposal gives a birth; a first touch by more than
+one permanently blocks the vertex. Write $b_{a,d}(v,t)$ for the birth
+indicator at time $t$ in $\Omega_{a,d}$, zero outside the domain. The
+polynomial $L_{a,d}(z)$ counts births by time, with
+$[z^t]L_{a,d}=\sum_v b_{a,d}(v,t)$. Set $\Delta_{a,d}=L_{a,d}-L_{a,d+1}$.
+For dyadic $a>d$ (dyadic means a power of two), \cite[(17), Lemma~17]{cloitre}
+gives the enclosure-independent polynomial $E_d$ by
+$\Delta_{a,d}=z^{2a-d-1}E_d$. Put $e_j(d)=[z^j]E_d$. At any time $t$,
+$[z^t]\Delta_{a,d}$ is the sum of the signed weights
+$\sigma_{a,d}(v,t)=b_{a,d}(v,t)-b_{a,d+1}(v,t)$.
+
+\begin{theorem}\label{main}
+For every dyadic $P$, every integer $0\le j<P$ and every integer $c\ge0$,
+\[
+ e_j(c+2P)=e_j(c).
+\]
+For $N\ge2$, let $q$ be the largest power of two strictly below $N$.
+The sequence $(E_c\bmod z^N)_{c\ge0}$ has least period $4q$.
+\end{theorem}
+
+\section{Moving the triangular boundary}
+The earliest possible birth at $v$ is at $g(v)+y$, since this quantity
+changes by one along each edge. By \cite[Lemma~7]{cloitre} a retained
+vertex is born then exactly when $x\mathbin{\&}y=0$ (bitwise AND).
+Indeed, both inequalities defining $D(a,K)$ are preserved on taking
+any neighbor in the quadrant with smaller earliest time, as required
+by that lemma.
+
+\begin{lemma}\label{wall}
+Let $0<m<M$ be integers, $P$ a dyadic divisor of $m$ and $1\le K\le2m$.
+In $D(m,K)$ and $D(M,K)$ the birth indicators agree at every vertex
+for times $t<h(v)=2x+p+2P$, with zero used for absent vertices.
+\end{lemma}
+\begin{proof}
+Only vertices $A(m-y,y)$ on the outer side of the boundary can have
+a neighbor in the smaller domain. None is born before its own $h$.
+Indeed $y=0$ is excluded by $K\le2m$, and for $y\ge P$ the earliest
+time $2m$ is at least $h$. For $0<y<P$ put $x=m-y$. If the vertex
+is retained, both predecessors $B(x-1,y)$ and $B(x,y-1)$ are retained.
+Modulo $P$, the numbers $x-1$ and $x$ equal $P-1-y$ and $P-1-(y-1)$.
+These are the binary complements of $y$ and $y-1$ in the low
+$\log_2 P$ bits. Both predecessors are therefore born at $2m-1$.
+Their simultaneous proposals permanently block $A(x,y)$.
+
+Induct on $t$, keeping equality of first touches on shared vertices
+and absence of exterior births, each below the indicated bound. The
+seed is common. For a neighbor $w$ of $v$ we have
+$t-1<h(v)-1\le h(w)$. Thus a shared vertex still untouched in one
+growth is untouched in both by the earlier comparisons at that vertex,
+and receives the same number of proposals. An exterior vertex away
+from the boundary has only exterior neighbors in the larger domain,
+so receives no proposal. The boundary calculation completes the induction.
+\end{proof}
+
+\begin{proof}[Proof of the shift in Theorem~\ref{main}]
+Proposition~37 and Theorem~39 of \cite{cloitre} cover $j=0$ and
+$j\ge1,\ c\ge j-1$, respectively. Suppose $c+2\le j<P$. Put
+\[
+ M=4P,\quad m=3P,\quad \widehat c=c+2P,\quad
+ \tau=2m-c-1,\quad s=\tau+j.
+\]
+For $\varepsilon=0,1$ the two diagonal bounds coincide at
+$K=2M-\widehat c-\varepsilon=2m-c-\varepsilon\in[1,2m]$.
+Here $s>2m$, beyond the time range of \cite[Lemma~38]{cloitre}.
+
+If $\sigma_{M,\widehat c}(v,s)$ or $\sigma_{m,c}(v,s)$ is nonzero,
+\cite[Lemma~36]{cloitre} gives $g(v)=\tau-i$ with $i\ge0$ and
+$i+y\le j$. Indeed the two adjacent-cut pairs have the same last
+layer $g=\tau$, and that lemma allows any positive integral height.
+Consequently
+\[
+ h(v)=\tau-i-y+2P\ge s+2(P-j)>s.
+\]
+Lemma~\ref{wall} equates both indicators separately on the union of the
+signed supports. Summing gives $[z^s]\Delta_{M,\widehat c}=[z^s]\Delta_{m,c}$.
+
+For $a=m,M$ subtract \cite[Theorem~12, (10)]{cloitre} at cuts $c$ and
+$c+1$. Since $P\mid a$ and $c+1\le P$, this gives
+$\Delta_{a,c}=z^{2(a-P)}\Delta_{P,c}$.
+Thus $\Delta_{M,c}=z^{2P}\Delta_{m,c}$. Reading both kernels at
+the dyadic height $M$ gives
+\[
+ e_j(\widehat c)=[z^s]\Delta_{M,\widehat c}
+ =[z^s]\Delta_{m,c}=[z^{s+2P}]\Delta_{M,c}=e_j(c).
+ \qedhere
+\]
+\end{proof}
+
+\section{The least period}
+\begin{proof}[Proof of sharpness in Theorem~\ref{main}]
+For each dyadic $q$ we claim
+\begin{equation}\label{witness}
+ e_q(3q-1)-e_q(q-1)=1.
+\end{equation}
+Take $M=4q$. For $d=q-1,3q-1$ use horizontal origins $k=3q,2q$,
+respectively. Write vertices as $(p,k+x,y)$. In either case the last
+layer has $g=2k+q$, and the read time is $2k+2q$.
+By \cite[Lemma~36]{cloitre}, a nonzero signed weight satisfies
+\[
+ 2x+y+p=q-i,\qquad i\ge0,\qquad i+y\le q.
+\]
+Hence $2x+p\ge0$, so $x\ge0$. Also $2(x+y)+p\le2q$.
+
+For $x+y<q$ the domains match in these coordinates, for both cuts
+$d+\varepsilon$ with $\varepsilon=0,1$. Indeed their relative diagonal
+bounds are $q+1-\varepsilon$. Apply \cite[Lemma~38]{cloitre} with
+dyadic parameter $q$ and the two origins above. The smaller remaining
+height is $q$, so relative time $2q$ is allowed whenever
+$2q<2x+p+2q$. The only exceptions are $A(k,y)$ with $y<q$.
+When retained, they are born at relative time $2y<2q$ by Lemma~7
+of \cite{cloitre}, since $q\mid k$. Thus all signed weights agree
+in this common region.
+
+If $x+y=q$, the displayed constraints force $p=i=x=0$ and $y=q$.
+The first domain excludes this vertex by height. In the second,
+$A(2q,q)$ lies on the last layer and disappears at the next cut.
+Since $(2q)\mathbin{\&}q=0$, it is born at the read time, contributing
+$+1$. This proves \eqref{witness}.
+
+The shift already proved with $P=2q$ makes $4q$ a period both of
+$e_q$ and of the truncation for $q<N\le2q$. Their least periods
+divide $4q$ (division by the least period leaves a remainder which,
+if positive, is also a period). Any proper divisor divides $2q$,
+contrary to \eqref{witness}. Thus both least periods are $4q$.
+\end{proof}
+
+\section{Binomial windows}
+For $j\ge1$ put $p_j=2^{\lfloor\log_2 j\rfloor+2}$ and, as in
+\cite[(43)]{cloitre}, put $\pi_j(r)=e_j(j-1+((r-j+1)\bmod p_j))$
+for $0\le r<p_j$, using nonnegative remainders.
+Write $v_j(n)=[z^j]\mathcal V_n(z)=\sum_{c=0}^n\binom nc e_j(c)$
+by \cite[(38)]{cloitre}, and $(\nabla f)(n)=f(n+1)-f(n)$.
+
+\begin{corollary}
+For all $c,n\ge0$ we have $e_j(c)=\pi_j(c\bmod p_j)$ and
+$\nabla^{p_j}v_j(n)=v_j(n)$. Both corrections $\eta_j$ and
+$\vartheta_j$ in \cite[(43)--(44)]{cloitre} vanish identically.
+\end{corollary}
+\begin{proof}
+Take $P=p_j/2$ in Theorem~\ref{main}. The representative in the
+definition of $\pi_j$ is congruent to $c$ modulo $p_j$ and equals
+$c+p_j$ for $0\le c\le j-2$. Thus the prefix differences $\eta_j$
+and their binomial sum $\vartheta_j$ vanish. By Pascal's identity
+$\nabla$ replaces $e_j(c)$ in the sum for $v_j$ by $e_j(c+1)$.
+Iterating $p_j$ times proves the recurrence.
+\end{proof}
+
+This removes the factor $\nabla^{j-1}$ in \cite[Corollary~41]{cloitre}.
+Cloitre's Appendix~B verifies minimality for $1\le j\le63$.
+Equation~\eqref{witness} settles all dyadic degrees. A general
+least-period formula for the remaining degrees and a direct rule
+for the lists $\pi_j$ are beyond this argument.
+
+\section{Proof coverage}\label{sec:scope}
+In \href{https://github.com/the-omega-institute/trureturing/blob/ca74b0147c8f6d0262f5ebc31b73b593a858eb4c/D5/S3/StatisticalMechanics/CellularAutomata/CloitreVToothpickPrefix.lean#L175}{\texttt{CloitreVToothpickPrefix.lean}},
+\texttt{result} proves the shift by twice the least dyadic $P>j$, agreement with the
+Euclidean representative, and vanishing of the difference for
+$j\ge1$ and $c+2\le j$, using the integer coefficient
+\texttt{birthKernelEntry}. The auxiliary \texttt{prefix\_shift} proves
+the prefix shift at every dyadic $P>j$.
+\href{https://github.com/the-omega-institute/trureturing/blob/ca74b0147c8f6d0262f5ebc31b73b593a858eb4c/D5/S3/StatisticalMechanics/CellularAutomata/HoneycombFirstTouch.lean}{\texttt{HoneycombFirstTouch.lean}}
+proves the earliest-birth law for $d\le a$ and the boundary comparison
+(\texttt{clipped\_first\_touch}) assuming earliest births on the larger
+domain for $x\mathbin{\&}y=0$. In the shift proof the required cuts
+satisfy $\widehat c+\varepsilon\le M$. Lemma~\ref{wall} in its full
+range uses Cloitre's Lemma~7.
+\href{https://github.com/the-omega-institute/trureturing/blob/ca74b0147c8f6d0262f5ebc31b73b593a858eb4c/D5/S3/StatisticalMechanics/CellularAutomata/HoneycombBirthKernel.lean}{\texttt{HoneycombBirthKernel.lean}}
+proves the support bound, copy identity and dyadic coefficient formula.
+The all-index shift, sharpness argument and binomial recurrence are
+written proofs. The accompanying program checks finite examples.
+
+\begin{thebibliography}{9}
+\bibitem{cloitre} Beno\^it Cloitre, \emph{On the V-toothpick sequence},
+arXiv:2611.23172v1 (2026), \url{https://arxiv.org/html/2611.23172v1}.
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}
+

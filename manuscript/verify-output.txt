@@ -1,0 +1,11 @@
+Period lists for j=1, 2, 3 agree with Proposition 43
+P=4: 3 prefix comparisons, 0 with nonzero common coefficient
+P=8: 21 prefix comparisons, 0 with nonzero common coefficient
+P=16: 105 prefix comparisons, 0 with nonzero common coefficient
+P=32: 465 prefix comparisons, 0 with nonzero common coefficient
+P=128, j=64, c=0: common coefficient 0
+P=128, j=65, c=1: common coefficient 0
+P=128, j=95, c=93: common coefficient 0
+P=128, j=127, c=125: common coefficient 0
+Half-period differences equal 1 for q = 1, 2, 4, 8, 16, 32, 64, 128
+Forward difference of order p_j equals the window for 1 <= j <= 15, 0 <= n <= 16

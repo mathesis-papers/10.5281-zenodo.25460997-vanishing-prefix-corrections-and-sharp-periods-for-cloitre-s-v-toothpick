@@ -1,0 +1,23 @@
+{
+  "id": "cloitre-2026-v-toothpick-prefix",
+  "revision": 2,
+  "problem_ids": [
+    "cloitre-2026-v-toothpick-prefix"
+  ],
+  "topic": "The prefix-correction question in Section 9 of Benoît Cloitre's On the V-toothpick sequence",
+  "title": "Vanishing prefix corrections and sharp periods for Cloitre's V-toothpick kernel",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We answer Cloitre's open question (arXiv:2611.23172v1, p. 30, §9, third paragraph) by showing that a change of the triangular boundary leaves the relevant births unchanged, so every prefix correction vanishes. For a power of two P ≥ 2, the kernel modulo z^P has least period 2P from index zero. A single boundary birth distinguishes the two halves of the period.",
+  "summary": "For N ≥ 2, let q be the largest power of two below N. The least period of the V-toothpick kernel modulo z^N is 4q. The proof gives the same least period for degree q and removes the polynomial correction from the binomial windows.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/ca74b0147c8f6d0262f5ebc31b73b593a858eb4c/D5/S3/StatisticalMechanics/CellularAutomata/CloitreVToothpickPrefix.lean#L175"
+}

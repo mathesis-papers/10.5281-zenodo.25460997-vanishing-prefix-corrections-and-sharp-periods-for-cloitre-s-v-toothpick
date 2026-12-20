@@ -1,0 +1,115 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:cloitre-2026-v-toothpick-prefix:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "ca74b0147c8f6d0262f5ebc31b73b593a858eb4c",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ca74b0147c8f6d0262f5ebc31b73b593a858eb4c/D5/S3/StatisticalMechanics/CellularAutomata/CloitreVToothpickPrefix.lean#L175"
+      },
+      "lineage": "collected:cloitre-2026-v-toothpick-prefix:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "cloitre-2026-v-toothpick-prefix",
+      "scope": "in_scope",
+      "statement": "For every dyadic $P$, every integer $0\\le j<P$ and every integer $c\\ge0$,\n\\[\n e_j(c+2P)=e_j(c).\n\\]\nFor $N\\ge2$, let $q$ be the largest power of two strictly below $N$.\nThe sequence $(E_c\\bmod z^N)_{c\\ge0}$ has least period $4q$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Vanishing prefix corrections and sharp periods for Cloitre's V-toothpick kernel",
+      "toolchain": null,
+      "version": 2,
+      "work": "cloitre-2026-v-toothpick-prefix"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:cloitre-2026-v-toothpick-prefix:2:s2",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "ca74b0147c8f6d0262f5ebc31b73b593a858eb4c",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ca74b0147c8f6d0262f5ebc31b73b593a858eb4c/D5/S3/StatisticalMechanics/CellularAutomata/CloitreVToothpickPrefix.lean#L175"
+      },
+      "lineage": "collected:cloitre-2026-v-toothpick-prefix:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "cloitre-2026-v-toothpick-prefix",
+      "scope": "in_scope",
+      "statement": "Let $0<m<M$ be integers, $P$ a dyadic divisor of $m$ and $1\\le K\\le2m$.\nIn $D(m,K)$ and $D(M,K)$ the birth indicators agree at every vertex\nfor times $t<h(v)=2x+p+2P$, with zero used for absent vertices.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Vanishing prefix corrections and sharp periods for Cloitre's V-toothpick kernel",
+      "toolchain": null,
+      "version": 2,
+      "work": "cloitre-2026-v-toothpick-prefix"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:cloitre-2026-v-toothpick-prefix:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "ca74b0147c8f6d0262f5ebc31b73b593a858eb4c",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ca74b0147c8f6d0262f5ebc31b73b593a858eb4c/D5/S3/StatisticalMechanics/CellularAutomata/CloitreVToothpickPrefix.lean#L175"
+      },
+      "lineage": "collected:cloitre-2026-v-toothpick-prefix:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "cloitre-2026-v-toothpick-prefix",
+      "scope": "in_scope",
+      "statement": "For all $c,n\\ge0$ we have $e_j(c)=\\pi_j(c\\bmod p_j)$ and\n$\\nabla^{p_j}v_j(n)=v_j(n)$. Both corrections $\\eta_j$ and\n$\\vartheta_j$ in \\cite[(43)--(44)]{cloitre} vanish identically.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Vanishing prefix corrections and sharp periods for Cloitre's V-toothpick kernel",
+      "toolchain": null,
+      "version": 2,
+      "work": "cloitre-2026-v-toothpick-prefix"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 69156,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "4db965586881903593a4b5fdb4b1a3174c210c3be7af0bae08404f694df93cc9",
+      "sha256": "4db965586881903593a4b5fdb4b1a3174c210c3be7af0bae08404f694df93cc9"
+    },
+    "source": {
+      "bytes": 8300,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "e88e11f5cac2c445d0490f3e2ba45a4217028c4874529b0d9d080eeb701d6f97",
+      "sha256": "e88e11f5cac2c445d0490f3e2ba45a4217028c4874529b0d9d080eeb701d6f97"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer Cloitre's open question (arXiv:2611.23172v1, p. 30, §9, third paragraph) by showing that a change of the triangular boundary leaves the relevant births unchanged, so every prefix correction vanishes. For a power of two P ≥ 2, the kernel modulo z^P has least period 2P from index zero. A single boundary birth distinguishes the two halves of the period.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "ca74b0147c8f6d0262f5ebc31b73b593a858eb4c",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/ca74b0147c8f6d0262f5ebc31b73b593a858eb4c/D5/S3/StatisticalMechanics/CellularAutomata/CloitreVToothpickPrefix.lean#L175"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 69156,
+      "sha256": "4db965586881903593a4b5fdb4b1a3174c210c3be7af0bae08404f694df93cc9",
+      "url": "/api/v1/collected-papers/cloitre-2026-v-toothpick-prefix/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-20T19:31:07.617671263Z",
+    "record": "cloitre-2026-v-toothpick-prefix",
+    "repository_name": "10.5281-zenodo.25460997-vanishing-prefix-corrections-and-sharp-periods-for-cloitre-s-v-toothpick",
+    "source": {
+      "bytes": 8300,
+      "sha256": "e88e11f5cac2c445d0490f3e2ba45a4217028c4874529b0d9d080eeb701d6f97",
+      "url": "/api/v1/collected-papers/cloitre-2026-v-toothpick-prefix/files/source?version=2"
+    },
+    "title": "Vanishing prefix corrections and sharp periods for Cloitre's V-toothpick kernel",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-20T19:31:07.617671263Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "cloitre-2026-v-toothpick-prefix"
+  }
+}
