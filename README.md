@@ -5,13 +5,15 @@
 We answer Cloitre's open question (arXiv:2611.23172v1, p. 30, §9, third paragraph) by showing that a change of the triangular boundary leaves the relevant births unchanged, so every prefix correction vanishes. For a power of two P ≥ 2, the kernel modulo z^P has least period 2P from index zero. A single boundary birth distinguishes the two halves of the period.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25460998](https://doi.org/10.5281/zenodo.25460998)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25460997](https://doi.org/10.5281/zenodo.25460997)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [cloitre-2026-v-toothpick-prefix](https://mathesis-omega-research.apps.chrono-ai.fun/papers/cloitre-2026-v-toothpick-prefix?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Vanishing prefix corrections and sharp periods for Cloitre's V-toothpick kernel. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/cloitre-2026-v-toothpick-prefix?version=2
+Haobo Ma, Wenlin Zhang (2026). Vanishing prefix corrections and sharp periods for Cloitre's V-toothpick kernel. Mathesis, version 2. https://doi.org/10.5281/zenodo.25460998
 
 ## Statement progress
 
